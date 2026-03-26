@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "name": "Ana Lima",
+    "age": 25,
+    "played": [
+      {
+        "id": 6,
+        "name": "Cyberpunk 2077",
+        "category": "RPG",
+        "price": 149.99,
+        "multiplayer": false
+      },
+      {
+        "id": 8,
+        "name": "Pathfinder: Kingmaker",
+        "category": "RPG",
+        "price": 49.99,
+        "multiplayer": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bruno Ferreira",
+    "age": 27,
+    "played": [
+      {
+        "id": 9,
+        "name": "Pillars of Eternity II: Deadfire",
+        "category": "RPG",
+        "price": 69.99,
+        "multiplayer": false
+      },
+      {
+        "id": 10,
+        "name": "Disco Elysium",
+        "category": "RPG",
+        "price": 89.99,
+        "multiplayer": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Camila Souza",
+    "age": 30,
+    "played": [
+      {
+        "id": 4,
+        "name": "Baldur's Gate 3",
+        "category": "RPG",
+        "price": 199.99,
+        "multiplayer": true
+      },
+      {
+        "id": 3,
+        "name": "Dark Souls III",
+        "category": "RPG",
+        "price": 119.99,
+        "multiplayer": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Diego Almeida",
+    "age": 22,
+    "played": [
+      {
+        "id": 1,
+        "name": "The Witcher 3: Wild Hunt",
+        "category": "RPG",
+        "price": 99.99,
+        "multiplayer": false
+      },
+      {
+        "id": 6,
+        "name": "Cyberpunk 2077",
+        "category": "RPG",
+        "price": 149.99,
+        "multiplayer": false
+      },
+      {
+        "id": 7,
+        "name": "Dragon Age: Inquisition",
+        "category": "RPG",
+        "price": 59.99,
+        "multiplayer": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Eduarda Nunes",
+    "age": 28,
+    "played": [
+      {
+        "id": 8,
+        "name": "Pathfinder: Kingmaker",
+        "category": "RPG",
+        "price": 49.99,
+        "multiplayer": false
+      },
+      {
+        "id": 9,
+        "name": "Pillars of Eternity II: Deadfire",
+        "category": "RPG",
+        "price": 69.99,
+        "multiplayer": false
+      },
+      {
+        "id": 10,
+        "name": "Disco Elysium",
+        "category": "RPG",
+        "price": 89.99,
+        "multiplayer": false
+      }
+    ]
+  }
+]

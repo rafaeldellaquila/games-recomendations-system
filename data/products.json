@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "The Witcher 3: Wild Hunt",
+    "category": ["RPG", "Adventure"],
+    "price": 99.99,
+    "multiplayer": false
+  },
+  {
+    "id": 2,
+    "name": "Divinity: Original Sin 2",
+    "category": ["RPG", "Turn Based"],
+    "price": 89.99,
+    "multiplayer": true
+  },
+  {
+    "id": 3,
+    "name": "Dark Souls III",
+    "category": ["RPG", "Action"],
+    "price": 119.99,
+    "multiplayer": true
+  },
+  {
+    "id": 4,
+    "name": "Baldur's Gate 3",
+    "category": ["RPG", "Turn Based"],
+    "price": 199.99,
+    "multiplayer": true
+  },
+  {
+    "id": 5,
+    "name": "Skyrim Special Edition",
+    "category": ["RPG", "Adventure"],
+    "price": 79.99,
+    "multiplayer": true
+  },
+  {
+    "id": 6,
+    "name": "Cyberpunk 2077",
+    "category": ["RPG", "Action"],
+    "price": 149.99,
+    "multiplayer": false
+  },
+  {
+    "id": 7,
+    "name": "Dragon Age: Inquisition",
+    "category": ["RPG", "Adventure"],
+    "price": 59.99,
+    "multiplayer": true
+  },
+  {
+    "id": 8,
+    "name": "Pathfinder: Kingmaker",
+    "category": ["RPG", "Turn Based"],
+    "price": 49.99,
+    "multiplayer": false
+  },
+  {
+    "id": 9,
+    "name": "Pillars of Eternity II: Deadfire",
+    "category": ["RPG", "Adventure"],
+    "price": 69.99,
+    "multiplayer": false
+  },
+  {
+    "id": 10,
+    "name": "Disco Elysium",
+    "category": ["RPG", "Turn Based"],
+    "price": 89.99,
+    "multiplayer": false
+  }
+]
